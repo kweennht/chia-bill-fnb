@@ -2482,9 +2482,9 @@ var qrcode = function() {
 <script>
 {
 const KEY='chia-tien-fnb-v1',KEY2='chia-tien-an-hang-v2',KEYM='chia-tien-mode';
-const SAMPLE={final:'342.010',rnd:'1',people:[{n:'An',c:'90.000',p:false},{n:'Bình',c:'90.000',p:false},{n:'Chi',c:'90.000',p:false},{n:'Dung',c:'85.000',p:false},{n:'Giang',c:'80.000',p:false}]};
-const SAMPLE2={final:'832.000',rnd:'1000',nid:3,items:[{id:1,n:'Khăn',t:'u',c:'2.000'},{id:2,n:'Trà đá',t:'u',c:'5.000'}],
-  people:[{n:'An',p:false,e:true,q:{1:1,2:1}},{n:'Bình',p:false,e:true,q:{1:1,2:1}},{n:'Chi',p:false,e:true,q:{1:1,2:1}},{n:'Dung',p:false,e:true,q:{1:1,2:1}},{n:'Giang',p:false,e:true,q:{1:0,2:1}},{n:'Hà',p:false,e:true,q:{1:1,2:1}}]};
+const SAMPLE={final:'',rnd:'1',people:[{n:'Quyên',c:'',p:false},{n:'',c:'',p:false},{n:'',c:'',p:false},{n:'',c:'',p:false},{n:'',c:'',p:false}]};
+const SAMPLE2={final:'',rnd:'1000',nid:3,items:[{id:1,n:'Khăn',t:'u',c:'2.000'},{id:2,n:'Trà đá',t:'u',c:'5.000'}],
+  people:[{n:'Quyên',m:'',p:false,e:true,q:{1:1,2:1}},{n:'',m:'',p:false,e:true,q:{1:1,2:1}},{n:'',m:'',p:false,e:true,q:{1:1,2:1}},{n:'',m:'',p:false,e:true,q:{1:1,2:1}}]};
 const clone=o=>JSON.parse(JSON.stringify(o));
 const load=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));if(v&&Array.isArray(v.people))return v}catch(e){}return clone(d)};
 let S=load(KEY,SAMPLE),O=load(KEY2,SAMPLE2);
