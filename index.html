@@ -2488,6 +2488,9 @@ const SAMPLE2={final:'',rnd:'1000',nid:3,items:[{id:1,n:'Khăn',t:'u',c:'2.000'}
 const clone=o=>JSON.parse(JSON.stringify(o));
 const load=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));if(v&&Array.isArray(v.people))return v}catch(e){}return clone(d)};
 let S=load(KEY,SAMPLE),O=load(KEY2,SAMPLE2);
+{const nm=a=>(a||[]).map(p=>p.n).join(','),OLD1=['Quyên,Hạnh,Nấm,Thu,VA','An,Bình,Chi,Dung,Giang'],OLD2=['Quyên,Nhi,Chang,Thu,Hạnh,Vân Anh','An,Bình,Chi,Dung,Giang,Hà'];
+  if(OLD1.includes(nm(S.people)))S=clone(SAMPLE);
+  if(OLD2.includes(nm(O.people))){O.people=clone(SAMPLE2.people);O.final='';O.people.forEach(p=>p.q=Object.fromEntries(O.items.map(it=>[it.id,1])))}}
 for(const it of O.items||[])if(it.id===2&&it.n==='Bia'&&it.c==='20.000'){it.n='Trà đá';it.c='5.000'}
 let mode='on',undoState=null,tt;
 try{mode=localStorage.getItem(KEYM)==='off'?'off':'on'}catch(e){}
